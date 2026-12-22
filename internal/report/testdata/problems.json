@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "name": "comet",
+    "path": "/projects/comet",
+    "stacks": [
+      {
+        "id": "node",
+        "name": "Node.js",
+        "manifests": [
+          "package.json"
+        ]
+      },
+      {
+        "id": "rust",
+        "name": "Rust",
+        "manifests": [
+          "Cargo.toml"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "readme",
+      "title": "README",
+      "status": "pass",
+      "message": "README.md",
+      "recommendation": ""
+    },
+    {
+      "id": "license",
+      "title": "License",
+      "status": "fail",
+      "message": "not found",
+      "recommendation": "Add a LICENSE <file>."
+    },
+    {
+      "id": "gitignore",
+      "title": "Ignore rules",
+      "status": "warn",
+      "message": "no rules",
+      "recommendation": "Add a .gitignore."
+    }
+  ],
+  "summary": {
+    "passed": 1,
+    "warnings": 1,
+    "failed": 1
+  }
+}

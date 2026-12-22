@@ -1,0 +1,6 @@
+π project inspector
+notes / no stack detected
+
+PASS  README  README.md
+
+1 passed

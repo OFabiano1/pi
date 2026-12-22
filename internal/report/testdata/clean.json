@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "name": "notes",
+    "path": "/projects/notes",
+    "stacks": []
+  },
+  "checks": [
+    {
+      "id": "readme",
+      "title": "README",
+      "status": "pass",
+      "message": "README.md",
+      "recommendation": ""
+    }
+  ],
+  "summary": {
+    "passed": 1,
+    "warnings": 0,
+    "failed": 0
+  }
+}

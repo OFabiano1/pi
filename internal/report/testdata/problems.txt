@@ -1,0 +1,12 @@
+π project inspector
+comet / Node.js + Rust
+
+PASS  README        README.md
+FAIL  License       not found
+WARN  Ignore rules  no rules
+
+1 passed · 1 warning · 1 failed
+
+To fix:
+  - Add a LICENSE <file>.
+  - Add a .gitignore.
