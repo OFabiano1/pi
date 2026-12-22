@@ -32,6 +32,7 @@ var known = []Stack{
 	{"rust", "Rust", []string{"Cargo.toml"}},
 	{"gradle", "Gradle/Kotlin", []string{"build.gradle.kts", "build.gradle", "settings.gradle.kts", "settings.gradle"}},
 	{"python", "Python", []string{"pyproject.toml", "setup.py", "setup.cfg", "requirements.txt", "Pipfile"}},
+	{"go", "Go", []string{"go.mod", "go.work"}},
 }
 
 // Load reads the root of the project at dir.

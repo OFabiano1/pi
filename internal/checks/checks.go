@@ -77,6 +77,7 @@ var buildOutput = map[string]string{
 	"rust":   "target/",
 	"gradle": "build/ and .gradle/",
 	"python": "__pycache__/ and .venv/",
+	"go":     "compiled binaries",
 }
 
 func gitignore(p inspect.Project) Result {

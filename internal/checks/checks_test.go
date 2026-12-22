@@ -98,6 +98,7 @@ func TestCheckStatuses(t *testing.T) {
 		{"manifest missing", nil, "manifest", Warn},
 		{"manifest blank", map[string]string{"Cargo.toml": "\n"}, "manifest", Fail},
 		{"one of two manifests blank", map[string]string{"package.json": "{}", "Cargo.toml": ""}, "manifest", Fail},
+		{"go workspace without a root module", map[string]string{"go.work": "go 1.24"}, "manifest", Pass},
 		// An empty settings.gradle beside a build file is valid Gradle.
 		{"blank secondary manifest", map[string]string{"build.gradle": "x", "settings.gradle": ""}, "manifest", Pass},
 
@@ -132,8 +133,8 @@ func TestGitFindsRepositoryInParentDirectory(t *testing.T) {
 }
 
 func TestGitignoreRecommendationNamesStackOutput(t *testing.T) {
-	got := run(t, map[string]string{"package.json": "{}", "Cargo.toml": "x"})["gitignore"].Recommendation
-	for _, want := range []string{"node_modules/", "target/"} {
+	got := run(t, map[string]string{"package.json": "{}", "Cargo.toml": "x", "go.mod": "x"})["gitignore"].Recommendation
+	for _, want := range []string{"node_modules/", "target/", "compiled binaries"} {
 		if !strings.Contains(got, want) {
 			t.Errorf("recommendation %q does not mention %s", got, want)
 		}

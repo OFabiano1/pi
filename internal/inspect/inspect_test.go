@@ -13,6 +13,7 @@ func TestLoadDetectsStacksFromFixtures(t *testing.T) {
 		"rust":    {{ID: "rust", Name: "Rust", Manifests: []string{"Cargo.toml"}}},
 		"gradle":  {{ID: "gradle", Name: "Gradle/Kotlin", Manifests: []string{"build.gradle.kts", "settings.gradle.kts"}}},
 		"python":  {{ID: "python", Name: "Python", Manifests: []string{"pyproject.toml"}}},
+		"go":      {{ID: "go", Name: "Go", Manifests: []string{"go.mod"}}},
 		"generic": {},
 		"mixed": {
 			{ID: "node", Name: "Node.js", Manifests: []string{"package.json"}},
