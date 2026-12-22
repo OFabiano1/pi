@@ -77,6 +77,7 @@ point pi at that package.
 | Rust | `Cargo.toml` |
 | Gradle/Kotlin | `build.gradle(.kts)`, `settings.gradle(.kts)` |
 | Python | `pyproject.toml`, `setup.py`, `setup.cfg`, `requirements.txt`, `Pipfile` |
+| Go | `go.mod`, `go.work` |
 
 A project can have more than one. Other projects still get the remaining checks.
 
